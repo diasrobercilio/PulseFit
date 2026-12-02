@@ -1,0 +1,6 @@
+{
+  "name": "PulseFit",
+  "description": "Plataforma tática de treinos, execução em tempo real, biomecânica e evolução física.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
